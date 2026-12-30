@@ -1,0 +1,6 @@
+supplier,model,condition,power_wp,source
+Example A,DEMO-410,STC,410,A-sheet
+Example A,DEMO-410,STC,415,A-addendum
+Example A,DEMO-410,NOCT,308,A-thermal
+Example B,DEMO-425,STC,425,B-sheet
+Example B,DEMO-425,STC,425,B-addendum
